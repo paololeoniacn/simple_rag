@@ -1,0 +1,35 @@
+# Ambiente Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Database vettoriale e cache
+chroma_storage/
+faiss_index/
+*.db
+*.sqlite
+
+# Modelli LLM locali
+models/*.gguf
+# es. mistral-7b-instruct.Q4_K_M.gguf
+*.gguf
+
+# File temporanei o intermedi
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Dati utente o documenti
+docs/*.pdf
+docs/*.docx
+docs/*.csv
+docs/*.xlsx
+# docs/*.md for test purpose
+# docs/*.txt
+
+# macOS
+.DS_Store_
