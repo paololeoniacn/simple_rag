@@ -1,0 +1,13 @@
+Panoramica del progetto "Atlas"
+
+Atlas è una piattaforma web per la gestione di documenti tecnici.
+Le principali funzionalità includono:
+- caricamento e versionamento di file PDF e Markdown
+- ricerca full-text e per tag
+- esportazione automatica in formato HTML statico
+
+Stack tecnologico:
+- Backend: Python FastAPI
+- Frontend: Svelte
+- Database: PostgreSQL
+- Storage: MinIO compatibile S3

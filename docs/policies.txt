@@ -1,0 +1,7 @@
+Politiche interne del team
+
+- Orario flessibile: 9:00–18:00 con una pausa di 1 ora.
+- Tutte le richieste di ferie vanno inserite nel sistema HR almeno 7 giorni prima.
+- Ogni venerdì si tiene una retrospettiva di 30 minuti.
+- Le code review devono essere completate entro 24 ore dalla creazione della pull request.
+- È vietato l'uso di credenziali personali per ambienti condivisi.

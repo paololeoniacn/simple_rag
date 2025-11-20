@@ -7,6 +7,7 @@ import glob
 import contextlib
 import io
 import pprint
+import time
 
 IS_DEBUG_ON = False
 
@@ -70,7 +71,7 @@ print(model_path)
 # è quasi sempre colpa del prompt.
 
 prompt = (
-    "You are a helpful assistant.\n" 
+    "Spiega come se fossi un docente universitario in italiano.\n" 
     "User: dimmi una curiosità su Roma\n" 
     "Assistant:"
 )
@@ -99,9 +100,11 @@ with quiet():
     # llm(...) fa la chiamata di completamento stile llama.cpp.
     # max_tokens = quanti token vogliamo generare in uscita
     # stop = fernare l'output su certe stringhe (quando il modello divaga USER:)
-
+    
+    t0 = time.time()
     out = llm(prompt, max_tokens=256, stop=["User:"])
-
+    t1 = time.time()
+    
     ##################################################
     # 5. ANALISI RISPOSTA
     ##################################################
@@ -134,6 +137,7 @@ print(f"Prompt tokens:     {usage.get('prompt_tokens', 'N/A')}")
 print(f"Completion tokens: {usage.get('completion_tokens', 'N/A')}")
 print(f"Totale tokens:     {usage.get('total_tokens', 'N/A')}")
 print(f"tokens generati:   {usage.get("completion_tokens", 'N/A')}")
+print(f"Velocità:          {usage.get('completion_tokens', 0)/(t1-t0):.2f} tok/s")
 
 
 ##################################################
